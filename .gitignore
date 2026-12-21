@@ -1,0 +1,6 @@
+# Local source PDF and build scripts (not needed for GitHub Pages)
+mav_f1.pdf
+extract_signals.py
+build_catalog.py
+__pycache__/
+*.pyc
